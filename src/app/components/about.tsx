@@ -21,7 +21,7 @@ const technicalSkills = [
 ];
 
 const glance: { term: string; lines: string[] }[] = [
-  { term: 'Experience', lines: ['6 years across ML, analytics, and LLM agents'] },
+  { term: 'Experience', lines: ['6 years across ML,', 'analytics, and LLM agents'] },
   { term: 'Organizations', lines: ['Electronic Arts · Krafton'] },
   { term: 'Education', lines: ['M.S. CS, Georgia Tech', 'M.S. Data & Society, LSE'] },
 ];
