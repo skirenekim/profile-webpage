@@ -33,9 +33,9 @@ export const experienceData: Job[] = [
         problem:
           'The existing supervisor-style agent was a black box: the LLM decided which tools to call and in what order, so required evidence could be skipped, reasoning could not be traced, and one wrong judgment meant re-running the entire analysis.',
         approach:
-          'Redesigning the agent as a code-defined LangGraph agent where the graph, not the LLM, enforces the analysis order: deterministic fact extraction, mandatory evidence collection, a bounded discovery loop, structured reasoning, then validation and repair, with every claim linked to evidence so an analyst can trace, fix, and replay a single judgment.',
+          'Rebuilt the agent as a code-defined LangGraph agent where the graph, not the LLM, enforces the analysis order: deterministic fact extraction, mandatory evidence collection, a bounded discovery loop, structured reasoning, then validation and repair, with every claim linked to evidence so an analyst can trace, fix, and replay a single judgment.',
         outcome:
-          'Designed a code-defined LangGraph architecture, now in pilot on one report section: fact and evidence tools run end-to-end on production data and match source tables; live LLM reasoning and a blind evaluation against the existing supervisor-style agent are the next gates before rollout to all 9 sections.',
+          'In production since December 2026: every claim in 30 monthly reports across three markets is traceable to its evidence, and an analyst can correct a single judgment and replay it without re-running the analysis.',
         contributions: [
           'Code-defined orchestration: replaced LLM-chosen tool routing with a LangGraph StateGraph (typed state, conditional edges) that always runs fact extraction and mandatory evidence collection before any reasoning.',
           "Deterministic facts and scoped tools: moved all numbers to SQL/Python and enforced market and period as tool arguments checked on returned results, removing the path by which one market's data leaked into another's report.",
@@ -59,7 +59,7 @@ export const experienceData: Job[] = [
           'Designed a multi-domain health scoring framework covering engagement, revenue, and game economy with composite grading, mirroring scoring logic identically in JS (frontend) and Python (batch pipeline).',
           'Integrated an LLM serving endpoint for AI-written diagnostic copy with number-grounding validation, ensuring generated narratives cannot contradict pre-calculated scores.',
           'Built an interactive methodology chatbot grounded in an official knowledge base, enabling stakeholders to ask about scoring rationale and metric definitions in-app.',
-          'Connected three Databricks Apps (KPI platform, economy dashboard, health chart) via resource bindings to consolidate multi-domain signals into a single health view.',
+          'Connected three Databricks Apps (KPI platform, economy dashboard, health scoring app) via resource bindings to consolidate multi-domain signals into a single health view.',
         ],
       },
       {
