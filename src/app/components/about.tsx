@@ -4,8 +4,8 @@ const coreExpertise = [
   'Agentic Analytics Automation',
   'Anomaly Detection',
   'Applied Machine Learning',
-  'KPI & Semantic Modeling',
   'Product & Behavioral Analytics',
+  'KPI & Semantic Modeling',
 ];
 
 const technicalSkills = [

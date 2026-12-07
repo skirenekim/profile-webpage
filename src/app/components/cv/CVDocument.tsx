@@ -15,7 +15,7 @@ const PROFILE = {
 };
 
 const SKILLS = {
-  core: ['Agentic Analytics Automation', 'Anomaly Detection', 'Applied Machine Learning', 'KPI & Semantic Modeling', 'Product & Behavioral Analytics'],
+  core: ['Agentic Analytics Automation', 'Anomaly Detection', 'Applied Machine Learning', 'Product & Behavioral Analytics', 'KPI & Semantic Modeling'],
   technical: ['Databricks', 'Docker', 'PyTorch', 'Python', 'S3', 'Spark', 'SQL', 'Tableau', 'TensorFlow'],
 };
 
