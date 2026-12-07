@@ -8,7 +8,7 @@ const links = [
   { label: 'Email', href: 'mailto:keks1208@naver.com', icon: Mail },
 ];
 
-const keywords = ['Agentic AI', 'Applied ML', 'User Behavior Analytics'];
+const keywords = ['Agentic Analytics', 'Applied ML', 'Behavioral Analytics'];
 
 export function Hero() {
   return (

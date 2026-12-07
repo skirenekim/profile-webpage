@@ -6,7 +6,7 @@ import { educationData, certifications } from '../../../data/educationData';
 const PROFILE = {
   name: 'Seong Kyung Kim',
   title: 'Senior Data Scientist',
-  subtitle: 'User Behavior Analytics · Agentic AI · Applied ML',
+  subtitle: 'Behavioral Analytics · Agentic Analytics · Applied ML',
   email: 'keks1208@naver.com',
   linkedin: 'linkedin.com/in/skirene',
   linkedinUrl: 'https://www.linkedin.com/in/skirene/',
@@ -15,7 +15,7 @@ const PROFILE = {
 };
 
 const SKILLS = {
-  core: ['Agentic AI Systems', 'Anomaly Detection', 'Applied Machine Learning', 'Data-Driven Decision Making', 'User Behavior Analytics'],
+  core: ['Agentic Analytics Automation', 'Anomaly Detection', 'Applied Machine Learning', 'KPI & Semantic Modeling', 'Product & Behavioral Analytics'],
   technical: ['Databricks', 'Docker', 'PyTorch', 'Python', 'S3', 'Spark', 'SQL', 'Tableau', 'TensorFlow'],
 };
 

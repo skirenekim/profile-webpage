@@ -1,11 +1,11 @@
 import { Section, Label, Chip, Block, Row, Mark } from './primitives';
 
 const coreExpertise = [
-  'Agentic AI Systems',
+  'Agentic Analytics Automation',
   'Anomaly Detection',
   'Applied Machine Learning',
-  'Data-Driven Decision Making',
-  'User Behavior Analytics',
+  'KPI & Semantic Modeling',
+  'Product & Behavioral Analytics',
 ];
 
 const technicalSkills = [
@@ -21,7 +21,7 @@ const technicalSkills = [
 ];
 
 const glance: { term: string; lines: string[] }[] = [
-  { term: 'Experience', lines: ['5+ years in applied ML'] },
+  { term: 'Experience', lines: ['6 years across ML, analytics, and LLM agents'] },
   { term: 'Organizations', lines: ['Electronic Arts · Krafton'] },
   { term: 'Education', lines: ['M.S. CS, Georgia Tech', 'M.S. Data & Society, LSE'] },
 ];
