@@ -33,9 +33,9 @@ export const experienceData: Job[] = [
         problem:
           'The existing supervisor-style agent was a black box: the LLM decided which tools to call and in what order, so required evidence could be skipped, reasoning could not be traced, and one wrong judgment meant re-running the entire analysis.',
         approach:
-          'Rebuilt the agent as a code-defined LangGraph agent where the graph, not the LLM, enforces the analysis order: deterministic fact extraction, mandatory evidence collection, a bounded discovery loop, structured reasoning, then validation and repair, with every claim linked to evidence so an analyst can trace, fix, and replay a single judgment.',
+          'Rebuilt the agent as a code-defined LangGraph agent where the graph, not the LLM, enforces the analysis order: deterministic fact extraction, mandatory evidence collection, a bounded discovery loop, structured reasoning, then validation and repair.',
         outcome:
-          'In production since December 2026: every claim in 30 monthly reports across three markets is traceable to its evidence, and an analyst can correct a single judgment and replay it without re-running the analysis.',
+          'Deployed to production in December 2026, making every claim in the 30 section reports produced each month across three markets traceable to its evidence and letting analysts correct and replay a single judgment without re-running the analysis.',
         contributions: [
           'Code-defined orchestration: replaced LLM-chosen tool routing with a LangGraph StateGraph (typed state, conditional edges) that always runs fact extraction and mandatory evidence collection before any reasoning.',
           "Deterministic facts and scoped tools: moved all numbers to SQL/Python and enforced market and period as tool arguments checked on returned results, removing the path by which one market's data leaked into another's report.",
