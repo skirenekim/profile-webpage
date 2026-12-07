@@ -53,10 +53,10 @@ export function About() {
         <div className="space-y-8">
           <Block label="Professional">
             <p className="text-sm leading-[1.85] text-ink-soft">
-              I am a Senior Data Scientist who applies AI and machine learning to automate workflows,
-              strengthen analytical systems, and support better operational decision-making. My focus
-              is on <Mark>user behavior analytics</Mark> and <Mark>agentic AI</Mark> — turning complex,
-              fragmented processes into practical solutions that translate ML into{' '}
+              I am a Senior Data Scientist who applies AI and machine learning to automate analytical
+              work, build the KPI systems teams rely on, and support better operating decisions. My
+              focus is <Mark>behavioral analytics</Mark> and <Mark>agentic AI</Mark> — turning
+              fragmented, manual analysis into systems that run in production and deliver{' '}
               <Mark>measurable impact</Mark>.
             </p>
           </Block>
