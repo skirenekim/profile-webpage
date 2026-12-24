@@ -209,7 +209,7 @@ export const experienceData: Job[] = [
         team: 'Individual Contributor',
         problem: 'Increased use of illegal programs caused core KPI decline and accelerated user churn.',
         approach: 'Built a deep learning-based cheat detection system integrating in-game and out-of-game logs, using a semi-supervised approach to address label noise.',
-        outcome: 'Improved cheat-related KPIs by ~72% — the first production ML deployment in the PUBG anti-cheat pipeline.',
+        outcome: 'Improved the internal metric that tracks cheating by ~72% — the first production ML deployment in the PUBG anti-cheat pipeline.',
         contributions: [
           'Built a deep learning-based cheat detection system integrating in-game and out-of-game logs.',
           'Designed a semi-supervised anomaly detection approach to address label noise.',
