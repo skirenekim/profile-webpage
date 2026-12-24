@@ -29,15 +29,15 @@ export const experienceData: Job[] = [
       {
         title: '[FC Online 4] Revenue Intelligence: Diagnostics, Promotion Optimization & Customer Migration Forecasting',
         period: '2026.12 - Present',
-        team: 'Cross-team program (3 teams)',
+        team: 'Cross-team (3 teams)',
         problem:
-          'Revenue was read in pieces: there was no single view of payer structure, no proof of which promotions lift revenue, and no forecast of how customers would move to a successor title.',
+          'Revenue was analyzed piecemeal: there was no single view of payer structure, no evidence of which promotions lifted revenue, and no forecast of how customers would move to a successor title.',
         approach:
-          'Structured the program into three workstreams. Diagnostics breaks revenue into paying customers × spend per payer and tracks payer movement and concentration in one dashboard. Optimization uses a payment prediction model to select target customers and runs promotion experiments to measure incremental revenue. Migration forecasts each customer\'s probability of moving to a successor title and their lifetime value, then simulates the revenue that moves with them.',
+          'Structured the program as three workstreams: a dashboard that splits revenue into payers × spend per payer and tracks payer movement and concentration; promotion experiments that use a payment prediction model to pick targets and measure incremental revenue; and a per-customer forecast of migration to a successor title and lifetime value, used to simulate the revenue that moves.',
         outcome:
-          'In progress: a two-phase roadmap and draft model and experiment designs are in place across analytics, ML, and an overseas analytics team, with payer diagnostics underway.',
+          'Established a two-phase roadmap and draft model and experiment designs across the analytics, ML, and overseas analytics teams; payer diagnostics are underway.',
         contributions: [
-          'Designed the three workstreams, each team\'s role, and the phase deliverables as the lead team.',
+          'As the lead team, defined the three workstreams, each team\'s role, and the deliverables for each phase.',
           'Running the payer diagnostics: movement types, top-payer concentration, and lapsed-payer return after promotions.',
           'Analyzed a past title migration to ground the conversion and lifetime value assumptions, and designed a post-launch check of forecasts against actuals.',
         ],
@@ -68,7 +68,7 @@ export const experienceData: Job[] = [
         problem:
           'Product directors needed a standardized monthly read on overall service health — spanning engagement, revenue, and game economy — but lacked a consistent framework for interpreting raw KPI tables without analyst support.',
         approach:
-          'Designed a multi-domain health scoring system (S/A/B/C/D/F composite grades across engagement, revenue, and game economy) and wired a domain-specific LLM serving endpoint to generate Korean-language diagnostic narratives, with all scoring logic computed deterministically before prose generation.',
+          'Designed a multi-domain health scoring system (S/A/B/C/D/F composite grades across engagement, revenue, and game economy) and wired a domain-specific LLM serving endpoint to generate diagnostic narratives, with all scoring logic computed deterministically before prose generation.',
         outcome:
           'Replaced manual monthly service reviews with an automated health report that product directors read without analyst involvement, released in Korean and English with a leadership guide (December 2026).',
         contributions: [
@@ -76,7 +76,7 @@ export const experienceData: Job[] = [
           'Integrated an LLM serving endpoint for AI-written diagnostic copy with number-grounding validation, ensuring generated narratives cannot contradict pre-calculated scores.',
           'Built an interactive methodology chatbot grounded in an official knowledge base, enabling stakeholders to ask about scoring rationale and metric definitions in-app.',
           'Connected three Databricks Apps (KPI platform, economy dashboard, health scoring app) via resource bindings to consolidate multi-domain signals into a single health view.',
-          'Built a score simulator and an approval workflow so stakeholders can test metric and weight changes, with only approved changes applied from the next monthly batch.',
+          'Built a score simulator and an approval workflow so stakeholders can test metric and weight changes, with approved changes taking effect in the next monthly batch.',
         ],
       },
       {
