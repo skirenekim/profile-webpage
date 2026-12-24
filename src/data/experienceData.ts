@@ -27,7 +27,7 @@ export const experienceData: Job[] = [
     accentBg: 'bg-[#6D94C5]',
     projects: [
       {
-        title: '[FC Online 4] Revenue Intelligence: Diagnostics, Promotion Optimization & Customer Migration Forecasting',
+        title: '[FC Online 4] Revenue Diagnostics, Promotion Optimization & Migration Forecasting',
         period: '2026.12 - Present',
         team: 'Cross-team (3 teams)',
         problem:
