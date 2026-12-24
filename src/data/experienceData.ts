@@ -47,19 +47,20 @@ export const experienceData: Job[] = [
       },
       {
         title: '[FC Online 4] Game Service Health Diagnostic System',
-        period: '2026.07 - 2026.11',
+        period: '2026.07 - 2026.12',
         team: 'Individual Contributor',
         problem:
           'Product directors needed a standardized monthly read on overall service health — spanning engagement, revenue, and game economy — but lacked a consistent framework for interpreting raw KPI tables without analyst support.',
         approach:
           'Designed a multi-domain health scoring system (S/A/B/C/D/F composite grades across engagement, revenue, and game economy) and wired a domain-specific LLM serving endpoint to generate Korean-language diagnostic narratives, with all scoring logic computed deterministically before prose generation.',
         outcome:
-          'Replaced manual monthly service reviews with an automated health report — enabling product directors to self-serve standardized cross-domain diagnostics without analyst involvement.',
+          'Replaced manual monthly service reviews with an automated health report that product directors read without analyst involvement, released in Korean and English with a leadership guide (December 2026).',
         contributions: [
           'Designed a multi-domain health scoring framework covering engagement, revenue, and game economy with composite grading, mirroring scoring logic identically in JS (frontend) and Python (batch pipeline).',
           'Integrated an LLM serving endpoint for AI-written diagnostic copy with number-grounding validation, ensuring generated narratives cannot contradict pre-calculated scores.',
           'Built an interactive methodology chatbot grounded in an official knowledge base, enabling stakeholders to ask about scoring rationale and metric definitions in-app.',
           'Connected three Databricks Apps (KPI platform, economy dashboard, health scoring app) via resource bindings to consolidate multi-domain signals into a single health view.',
+          'Built a score simulator and an approval workflow so stakeholders can test metric and weight changes, with only approved changes applied from the next monthly batch.',
         ],
       },
       {
