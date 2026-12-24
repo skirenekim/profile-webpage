@@ -29,15 +29,15 @@ export const experienceData: Job[] = [
       {
         title: '[FC Online 4] Revenue Diagnostics, Promotion Optimization & Migration Forecasting',
         period: '2026.12 - Present',
-        team: 'Cross-team (3 teams)',
+        team: 'Individual Contributor',
         problem:
           'Revenue was analyzed piecemeal: there was no single view of payer structure, no evidence of which promotions lifted revenue, and no forecast of how customers would move to a successor title.',
         approach:
           'Structured the program as three workstreams: a dashboard that splits revenue into payers × spend per payer and tracks payer movement and concentration; promotion experiments that use a payment prediction model to pick targets and measure incremental revenue; and a per-customer forecast of migration to a successor title and lifetime value, used to simulate the revenue that moves.',
         outcome:
-          'Established a two-phase roadmap and draft model and experiment designs across the analytics, ML, and overseas analytics teams; payer diagnostics are underway.',
+          'Established a two-phase roadmap and draft model and experiment designs; payer diagnostics are underway.',
         contributions: [
-          'As the lead team, defined the three workstreams, each team\'s role, and the deliverables for each phase.',
+          'Defined the three workstreams and the deliverables for each phase.',
           'Running the payer diagnostics: movement types, top-payer concentration, and lapsed-payer return after promotions.',
           'Analyzed a past title migration to ground the conversion and lifetime value assumptions, and designed a post-launch check of forecasts against actuals.',
         ],
