@@ -125,7 +125,7 @@ export const experienceData: Job[] = [
         title: '[FC Online 4] KPI Change Index & Executive Decision Support',
         period: '2024.12 - 2025.12',
         team: 'Team of 2',
-        problem: 'Inconsistent interpretation of monthly performance metrics among executives delayed data-driven decisions.',
+        problem: 'Inconsistent interpretation of monthly performance metrics among product and game directors delayed data-driven decisions.',
         approach: 'Designed a KPI Change Index framework using effect-size analysis to distinguish structural behavior shifts from short-term fluctuations.',
         outcome: 'Enabled faster and more consistent product decisions in recurring director-level reviews.',
         contributions: [
