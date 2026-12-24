@@ -27,7 +27,7 @@ export const experienceData: Job[] = [
     accentBg: 'bg-[#6D94C5]',
     projects: [
       {
-        title: '[FC Online 4] Revenue Diagnostics, Promotion Optimization & Migration Forecasting',
+        title: '[FC Online 4] Revenue Growth Program',
         period: '2026.12 - Present',
         team: 'Individual Contributor',
         problem:
@@ -154,7 +154,7 @@ export const experienceData: Job[] = [
     accentBg: 'bg-[#9B8EA8]',
     projects: [
       {
-        title: '[Battlegrounds] Report-Driven Novel Cheat Detection Automation',
+        title: '[Battlegrounds] Early-Warning System for New Cheats',
         period: '2024.06 - 2024.08',
         team: 'Team of 2',
         problem: 'Delayed cheat detection response increased user complaints and constrained KPI recovery.',
@@ -180,7 +180,7 @@ export const experienceData: Job[] = [
         ],
       },
       {
-        title: '[Battlegrounds] Teamkill Enforcement Redesign',
+        title: '[Battlegrounds] Penalty Policy Redesign',
         period: '2024.01 - 2024.05',
         team: 'Team of 2',
         problem: 'False-positive teamkill penalties damaged player trust and degraded core gameplay KPIs.',
@@ -204,7 +204,7 @@ export const experienceData: Job[] = [
         ],
       },
       {
-        title: '[Battlegrounds] ML-Based Cheat Detection & Matchmaking Isolation',
+        title: '[Battlegrounds] ML Cheat Detection and Player Isolation',
         period: '2022.09 - 2023.02',
         team: 'Individual Contributor',
         problem: 'Increased use of illegal programs caused core KPI decline and accelerated user churn.',
