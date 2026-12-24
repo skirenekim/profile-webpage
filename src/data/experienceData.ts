@@ -27,6 +27,22 @@ export const experienceData: Job[] = [
     accentBg: 'bg-[#6D94C5]',
     projects: [
       {
+        title: '[FC Online 4] Revenue Intelligence: Diagnostics, Promotion Optimization & Customer Migration Forecasting',
+        period: '2026.12 - Present',
+        team: 'Cross-team program (3 teams)',
+        problem:
+          'Revenue was read in pieces: there was no single view of payer structure, no proof of which promotions lift revenue, and no forecast of how customers would move to a successor title.',
+        approach:
+          'Structured the program into three workstreams. Diagnostics breaks revenue into paying customers × spend per payer and tracks payer movement and concentration in one dashboard. Optimization uses a payment prediction model to select target customers and runs promotion experiments to measure incremental revenue. Migration forecasts each customer\'s probability of moving to a successor title and their lifetime value, then simulates the revenue that moves with them.',
+        outcome:
+          'In progress: a two-phase roadmap and draft model and experiment designs are in place across analytics, ML, and an overseas analytics team, with payer diagnostics underway.',
+        contributions: [
+          'Designed the three workstreams, each team\'s role, and the phase deliverables as the lead team.',
+          'Running the payer diagnostics: movement types, top-payer concentration, and lapsed-payer return after promotions.',
+          'Analyzed a past title migration to ground the conversion and lifetime value assumptions, and designed a post-launch check of forecasts against actuals.',
+        ],
+      },
+      {
         title: '[FC Online 4] LangGraph-Based Evidence-Driven Analytical Agent',
         period: '2026.11 - Present',
         team: 'Individual Contributor',
