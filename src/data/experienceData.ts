@@ -80,7 +80,7 @@ export const experienceData: Job[] = [
         ],
       },
       {
-        title: '[FC Online 4] AI KPI Reporting & Prompt Management Platform',
+        title: '[FC Online 4] LLM-Powered KPI Reporting Platform',
         period: '2025.12 - 2026.06',
         team: 'Individual Contributor',
         problem:
@@ -98,7 +98,7 @@ export const experienceData: Job[] = [
         ],
       },
       {
-        title: '[FC Online 4] Churn Prediction & Proactive Intervention System',
+        title: '[FC Online 4] Churn Prediction and Retention Targeting',
         period: '2025.08 - 2026.04',
         team: 'Individual Contributor',
         problem: 'User engagement decline and churn were addressed reactively, limiting proactive intervention.',
@@ -110,7 +110,7 @@ export const experienceData: Job[] = [
         ],
       },
       {
-        title: '[Platform] Analytics Platform Consolidation & Databricks Deployment',
+        title: '[Platform] Analytics Platform Migration to Databricks',
         period: '2025.04 - 2025.11',
         team: 'Individual Contributor',
         problem: 'Fragmented analytics infrastructure across Jupyter, Snowflake, Airflow, and distributed data marts reduced efficiency and standardization.',
@@ -134,7 +134,7 @@ export const experienceData: Job[] = [
         ],
       },
       {
-        title: '[FC Online 4] Content Update Impact Analysis',
+        title: '[FC Online 4] Content Update Impact Measurement',
         period: '2025.01 - Present',
         team: 'Individual Contributor',
         problem: 'No consistent framework existed to evaluate content update performance or guide follow-up decisions.',
@@ -154,7 +154,7 @@ export const experienceData: Job[] = [
     accentBg: 'bg-[#9B8EA8]',
     projects: [
       {
-        title: '[Battlegrounds] Report-Driven Cheat Detection Automation',
+        title: '[Battlegrounds] Report-Driven Novel Cheat Detection Automation',
         period: '2024.06 - 2024.08',
         team: 'Team of 2',
         problem: 'Delayed cheat detection response increased user complaints and constrained KPI recovery.',
@@ -167,7 +167,7 @@ export const experienceData: Job[] = [
         ],
       },
       {
-        title: '[Dark & Darker] In-Game & Out-of-Game Schema Design',
+        title: '[Dark & Darker] Telemetry Schema Design for a New Title',
         period: '2024.06 - 2024.12',
         team: 'Team of 2',
         problem: 'No logging infrastructure existed to support anomaly detection for a new title in early development.',
@@ -180,7 +180,7 @@ export const experienceData: Job[] = [
         ],
       },
       {
-        title: '[Battlegrounds] Teamkill False-Positive Reduction & Policy Optimization',
+        title: '[Battlegrounds] Teamkill Enforcement Redesign',
         period: '2024.01 - 2024.05',
         team: 'Team of 2',
         problem: 'False-positive teamkill penalties damaged player trust and degraded core gameplay KPIs.',
@@ -192,7 +192,7 @@ export const experienceData: Job[] = [
         ],
       },
       {
-        title: '[Battlegrounds] Automated Macro Abuse Detection & Modeling',
+        title: '[Battlegrounds] Bot Farm Detection (Time-Series Deep Learning)',
         period: '2023.03 - 2023.11',
         team: 'Team of 2',
         problem: 'Macro-driven abuse and farming operations were increasing, causing in-game harm and KPI decline.',
@@ -217,7 +217,7 @@ export const experienceData: Job[] = [
         ],
       },
       {
-        title: '[Deep Learning Team] Robust ML Training with Noisy Labels',
+        title: '[Deep Learning Team] Robust Training Under Label Noise',
         period: '2022.06 - 2023.08',
         team: 'Individual Contributor',
         problem: 'Label noise in training data caused model instability and degraded detection performance.',
